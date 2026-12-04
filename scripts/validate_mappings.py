@@ -165,8 +165,16 @@ def _check_device_class_units(filename, merged_entry):
     )
 
 
+def _check_local(filename, merged_entry):
+    """``local`` is only supported on number entities; elsewhere it's ignored with a warning at runtime."""
+    if not merged_entry.get('local') or 'number' in merged_entry:
+        return None
+    return f"{filename}: property '{merged_entry['property']}' is local, which is only supported on number."
+
+
 CHECKS = (
     _check_entity_category_config_on_sensor,
+    _check_local,
     _check_hvac_option_values,
     _check_device_platform_pairing,
     _check_device_class_units,
@@ -221,7 +229,7 @@ def main(basedir):
         if '-' in filename.removesuffix('.yaml'):
             continue
         type_code = filename.removesuffix('.yaml')
-        with open(f"{device_dir}/{filename}") as f:
+        with open(f"{device_dir}/{filename}", encoding="utf-8") as f:
             doc = yaml.safe_load(f) or {}
         bases[type_code] = (
             {p['property']: p for p in (doc.get('properties') or [])},
@@ -231,7 +239,7 @@ def main(basedir):
     errors = []
     for filename in filenames:
         print(f"Validating {filename}")
-        with open(f"{device_dir}/{filename}", "r") as f:
+        with open(f"{device_dir}/{filename}", "r", encoding="utf-8") as f:
             mappings_yaml = yaml.safe_load(f)
         if mappings_yaml is None:
             print("Empty mapping file")

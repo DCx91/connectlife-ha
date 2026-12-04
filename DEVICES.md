@@ -169,10 +169,13 @@ have a feature-specific mapping file.
 | BCD-280WP2BWQ1              | Refrigerator             | 026              | [1b0280z0029j](custom_components/connectlife/mappings/026-1b0280z0029j.yaml)                               |
 | BC-303WP2BWQ1 / RL3B303SAWE | Refrigerator             | 026              | [1b0303z0009j](custom_components/connectlife/mappings/026-1b0303z0009j.yaml)                               |
 | BD/BC-310WP2BWF1           | Refrigerator             | 026              | [1b0310z0010j](custom_components/connectlife/mappings/026-1b0310z0010j.yaml)                               |
+| FT5K310GSFC / BD/BC-310WP2BWF1 | Refrigerator             | 026              | [1b0310z0081j](custom_components/connectlife/mappings/026-1b0310z0081j.yaml)                               |
 |                            | Refrigerator             | 026              | [1b0330z0079j](custom_components/connectlife/mappings/026-1b0330z0079j.yaml)                               |
 | HRCD483TBW                 | Refrigerator             | 026              | [1b0470z0012j](custom_components/connectlife/mappings/026-1b0470z0012j.yaml)                               |
 | RQ5P470SEIE                | Refrigerator             | 026              | [1b0470z0026j](custom_components/connectlife/mappings/026-1b0470z0026j.yaml)                               |
+| RQ5P470SAFE                | Refrigerator             | 026              | [1b0470z0029j](custom_components/connectlife/mappings/026-1b0470z0029j.yaml)                               |
 | RQ5P470SMIE                | Refrigerator             | 026              | [1b0470z0038j](custom_components/connectlife/mappings/026-1b0470z0038j.yaml)                               |
+| RQ5P470SEIE                | Refrigerator             | 026              | [1b0470z0262j](custom_components/connectlife/mappings/026-1b0470z0262j.yaml)                               |
 | RQ760N4SASE                | Refrigerator             | 026              | [1b0522z0308j](custom_components/connectlife/mappings/026-1b0522z0308j.yaml)                               |
 | RQ758N4SASE                | Refrigerator             | 026              | [1b0560z0336j](custom_components/connectlife/mappings/026-1b0560z0336j.yaml)                               |
 | RQ5X560SFLEF               | Refrigerator             | 026              | [1b0560z0452j](custom_components/connectlife/mappings/026-1b0560z0452j.yaml)                               |
@@ -182,6 +185,7 @@ have a feature-specific mapping file.
 | RS819N4ISU                 | Refrigerator             | 026              | [1b0628z0075j](custom_components/connectlife/mappings/026-1b0628z0075j.yaml)                               |
 | RS818N4TIE1                | Refrigerator             | 026              | [1b0628z0146j](custom_components/connectlife/mappings/026-1b0628z0146j.yaml)                               |
 | Hisense BCD-628WP1BSGF1Z11 | Refrigerator             | 026              | [1b0628z0223j](custom_components/connectlife/mappings/026-1b0628z0223j.yaml)                               |
+| RQ23G4FSEI                 | Refrigerator             | 026              | [1b0640z0207j](custom_components/connectlife/mappings/026-1b0640z0207j.yaml)                               |
 | Hisense BCD-668WP1BWF1R1   | Refrigerator             | 026              | [1b0668z0100j](custom_components/connectlife/mappings/026-1b0668z0100j.yaml)                               |
 | Gorenje NRB620E61X4WFE     | Refrigerator             | 026              | [8b0413z0011j](custom_components/connectlife/mappings/026-8b0413z0011j.yaml)                               |
 | ATAG KSK8178ND             | Refrigerator             | 026              | [bb0287z0001j](custom_components/connectlife/mappings/026-bb0287z0001j.yaml)                               |

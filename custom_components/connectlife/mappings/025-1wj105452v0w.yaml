@@ -3,7 +3,7 @@ properties:
     sensor:
       device_class: enum
       options:
-        0: "Not available"
+        0: "Stopped"
         1: "Weigh"
         2: "Prewash"
         3: "Wash"
@@ -26,33 +26,6 @@ properties:
       options:
         0: "0"
         30: "30"
-
-  # --- Delay machinery, read-only until verified ---
-  - property: SkipDelayProcess
-    # Write 1 (via set_value) while a delay is armed to test "skip wait, start now".
-    # If confirmed, promote to: buttons: [{key: skip_delay, write: {SkipDelayProcess: 1}}]
-    icon: mdi:play-speed
-    entity_category: diagnostic
-    sensor:
-      read_only: true
-  - property: Cancle_DelayEnd
-    icon: mdi:clock-remove
-    entity_category: diagnostic
-    sensor:
-      read_only: true
-  - property: Remote_hold
-    icon: mdi:remote
-    entity_category: diagnostic
-    sensor:
-      read_only: true
-  # --- Washer-dryer drying controls: exposed for observation ---
-  # These exist in the base mapping as disabled diagnostics; enabling here.
-  # Watch values while toggling each feature on the panel; when a property
-  # proves to be a clean 0/1 toggle, replace the override with: switch: {}
-  - property: DryingSwitch
-    icon: mdi:tumble-dryer
-    entity_category: diagnostic
-
   - property: DryModel
     icon: mdi:tumble-dryer
     entity_category: diagnostic
@@ -63,26 +36,14 @@ properties:
         0: "Wash"
         1: "Wash and Dry"
         2: "Dry"
-
   - property: dry_lever
     icon: mdi:tune-variant
     entity_category: diagnostic
-
-  - property: Gentle_Dry
-    icon: mdi:tumble-dryer
-    entity_category: diagnostic
-
-  - property: WindDrying
-    icon: mdi:fan
-    entity_category: diagnostic
-
-  - property: SingleAirDry
-    icon: mdi:air-filter
-    entity_category: diagnostic
-
-  - property: Washing_drying_linkage_state
-    icon: mdi:link
-    entity_category: diagnostic
+    sensor:
+      read_only: true
+      options:
+        0: "Wash cycle only"
+        1: "Drying cycle on"
   - property: ExtraRinseNum
     select:
       options:
@@ -138,3 +99,4 @@ properties:
         120: "120 mins"
         180: "180 mins"
         240: "240 mins"
+  - property: 
